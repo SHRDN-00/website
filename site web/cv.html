@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#f5f5f7">
+    <title>Ewan Tomkinson - My CV</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="cv-page">
+    <aside class="sidebar">
+        <h2>Ewan Tomkinson</h2>
+        <nav aria-label="Main navigation">
+            <ul>
+                <li><a class="nav-link" href="home.html">Home</a></li>
+                <li><a class="nav-link" href="about.html">About me</a></li>
+                <li><a class="nav-link" href="tests.html">My tests</a></li>
+                <li><a class="nav-link active" href="cv.html" aria-current="page">My CV</a></li>
+            </ul>
+        </nav>
+    </aside>
+
+    <div class="contact-box">
+        <p>Contact Me</p>
+        <a href="mailto:ewantomkinson@icloud.com" class="contact-button">✉ Email Me</a>
+        <a href="tel:+41799620767" class="contact-button">☎ Phone Me</a>
+    </div>
+
+    <main class="main-content cv-main">
+        <section class="cv-section" aria-labelledby="cv-title">
+            <div class="cv-heading-row">
+                <div>
+                    <p class="cv-eyebrow">PERSONAL PORTFOLIO</p>
+                    <h1 id="cv-title">My CV</h1>
+                </div>
+                <div class="cv-actions" aria-label="CV actions">
+                    <a class="cv-button cv-button-primary" href="CV_Ewan_Tomkinson.pdf" download>
+                        <span aria-hidden="true">↓</span> Download
+                    </a>
+                    <button class="cv-button cv-button-secondary" id="share-cv" type="button">
+                        <span aria-hidden="true">↑</span> Share
+                    </button>
+                </div>
+            </div>
+
+            <p id="share-status" class="share-status" aria-live="polite"></p>
+
+            <div class="cv-image-frame">
+                <img class="cv-image" src="cv-preview.png" alt="Preview of Ewan Tomkinson's CV" width="1191" height="1684">
+            </div>
+        </section>
+    </main>
+    <script src="script.js" defer></script>
+</body>
+</html>
